@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg"
+    android:orientation="vertical"
+    android:padding="19dp">
+
+    <TextView
+        android:id="@+id/tv_splash_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:background="#ff0000"
+        android:gravity="center"
+        android:padding="8dp"
+        android:text="Welcome to My SplashScreen"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/iv_splash_media"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_marginTop="36dp"
+        android:contentDescription="GIF media"
+        android:scaleType="fitCenter"
+        android:src="@drawable/coca_cola_black" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_frag_one"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#AD1902"
+            android:text="First fragment" />
+
+
+        <Button
+            android:id="@+id/btn_frag_two"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:background="#A11400"
+            android:text="Second fragment" />
+
+    </LinearLayout>
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/splash_fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="20dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

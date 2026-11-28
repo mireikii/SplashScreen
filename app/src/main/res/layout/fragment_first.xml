@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#CC000000"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="6dp"
+            android:text="New Flavour: Cherry Cola!"
+            android:textColor="#FF3614"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/iv_new_flavour"
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:layout_marginTop="14dp"
+            android:contentDescription="New flavour image"
+            android:scaleType="fitCenter"
+            android:src="@drawable/cherry"
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="#CC000000"
+            android:gravity="center"
+            android:padding="9dp"
+            android:text="Only 350 Ksh"
+            android:textColor="#FF3614"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btn_go_second"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Next Fragment" />
+
+    </LinearLayout>
+
+</FrameLayout>
